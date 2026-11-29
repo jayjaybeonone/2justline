@@ -1,0 +1,211 @@
+# forge2 dashboard — custom layout
+# Every service Jay runs, one tap from the TV or the phone.
+# Standing rule (Nov 12, 2026): EVERY website, page, and creation gets
+# added to this page.
+
+- Command:
+    - Control Center:
+        href: http://198.23.150.34/
+        description: Command dashboard (login required)
+    - TV Launcher:
+        href: http://198.23.150.34/tv/
+        description: Big-screen home base — LCARS TV OS
+    - TV TRON:
+        href: http://198.23.150.34/tv-tron/
+        description: TRON Light Cycle Grid skin — preview
+    - Photo Portfolio:
+        href: http://198.23.150.34/photo-portfolio/
+        description: Jermene Hayes — photography portfolio
+    - God's Eye View:
+        href: http://198.23.150.34/gods-eye/
+        description: OSINT globe — live flights, ships, satellites (revived)
+
+- Boards:
+    - Campaign Board:
+        href: http://198.23.150.34/campaign/
+        description: Justice for Justin Hayes — live day count
+    - Nike Drops Board:
+        href: http://198.23.150.34/drops/
+        description: SNKRS intel — what's droppin', when, how much
+    - ESPN Board:
+        href: http://198.23.150.34/sports/
+        description: My own ESPN board app — 10 leagues, live scores, self-hosted
+    - CTA Next Trains:
+        href: http://198.23.150.34/cta/
+        description: Live CTA arrivals for the Englewood stops — needs the free CTA key to light up
+    - Chicago Tonight:
+        href: http://198.23.150.34/tonight/
+        description: One screen — tonight's weather, Chicago teams, next trains, shows out
+    - Glance — Morning Feed:
+        href: http://198.23.150.34:8080/
+        description: Feed dashboard — Chicago weather, markets, Block Club + Reader headlines, server stats
+
+- Websites & Creations:
+    - Jay the Bartender — React Portfolio:
+        href: http://198.23.150.34/portfolio/
+        description: React + Framer Motion + Tailwind portfolio — record, pours, services, booking
+    - Jay the Bartender — Demo:
+        href: http://198.23.150.34/jay-demo/
+        description: Contenders-style concept page — physics poster hero
+    - Jay the Bartender — Tips & QR Page:
+        href: http://198.23.150.34/bartender2/
+        description: Fixed Nov 15 — real facts, Venmo/Cash App/Instagram QR codes, cocktail mixer, booking
+    - Jay the Bartender — Mixologist Page:
+        href: http://198.23.150.34/mixologist/
+        description: Fixed Nov 15 — the Aura & Essence template made his, scarlet edition
+    - CTRL+312 — DJ Management:
+        href: http://198.23.150.34/ctrl312/
+        description: Fixed Nov 15 — DJ booking/management page, repaired hero + booking form
+    - Life Cost Calculator:
+        href: http://198.23.150.34/life-calc/
+        description: Built Nov 15 — monthly cost of life, live totals + breakdown, saves on device
+    - The Englewood Board:
+        href: http://198.23.150.34/englewood/
+        description: Built Nov 15 — neighborhood postings + message board, moderated queue, 30-day listings
+    - JustIncredible Bartending School:
+        href: http://198.23.150.34/justincredible/
+        description: Added Nov 17 — one-week bartending course landing page, Chicago — curriculum, cohorts, pricing, waitlist
+    - PLAYGRID — Neon Arcade Prototype:
+        href: http://198.23.150.34/playgrid-prototype/
+        description: Added Nov 17 — clickable prototype of the Neon Arcade TV launcher, all 9 screens (design stage, Sva base)
+    - DJ HAZE:
+        href: http://198.23.150.34/dj-haze/
+        description: Added Nov 18 — mobile DJ promo + booking landing page, Chicago & suburbs — event types, packages, gallery, booking form
+    - Private Bartender — Weddings & Parties:
+        href: http://198.23.150.34/private-bartender/
+        description: Added Nov 18 — private-event bartender page, darkroom style — pick your date in the hero, menu set as a bar card, inquiry form
+    - Private Bartender — Corporate Events:
+        href: http://198.23.150.34/corporate-bartender/
+        description: Added Nov 18 — corporate-events edition of the private bartender page — same darkroom design, corporate-first copy
+    - Kettle & Kiln — Pottery Studio:
+        href: http://198.23.150.34/kettle-kiln/
+        description: Added Nov 18 — pottery classes landing page (template, Pilsen) — classes, example pricing, FAQ, signup form
+    - Daily Tarot Pull:
+        href: http://198.23.150.34/tarot/
+        description: Added Nov 18 — one tarot card a day from the full 78-card deck, new card at midnight Chicago time, plus a random-pull button
+    - Word of the Day:
+        href: http://198.23.150.34/word/
+        description: Added Nov 18 — one word a day with pronunciation audio, part of speech, and meaning (suvankar.cc dictionary API via local proxy)
+    - My IP Check:
+        href: http://198.23.150.34/ip/
+        description: Added Nov 18 — shows the public IP this device is presenting to the internet (ipify); doubles as a Tailscale exit-node check
+    - Coupon Codes:
+        href: http://198.23.150.34/codes/
+        description: Added Nov 18 — searchable coupon codes for 2,500+ independent online stores (Whale Coupons public data, loaded live in the browser; tap a code to copy it)
+    - Responsive Checker:
+        href: http://198.23.150.34/responsive/
+        description: Added Nov 19 — test any website on phone, tablet, and desktop viewports side by side; swap devices, rotate, custom sizes, shareable link
+    - Drink of the Day:
+        href: http://198.23.150.34/drink/
+        description: Added Nov 20 — one cocktail a day with photo, build, and recipe (TheCocktailDB), new pick at midnight Chicago time
+    - Bar Math:
+        href: http://198.23.150.34/bar-math/
+        description: Added Nov 20 — pour cost and menu pricing, tip split, and tip-out calculators; runs on the page, nothing saved
+    - ID Checker:
+        href: http://198.23.150.34/id-check/
+        description: Added Nov 20 — today's 21+ cutoff date big and clear, plus a birthdate checker with the Illinois vertical-ID note
+    - Raffle Wheel:
+        href: http://198.23.150.34/raffle/
+        description: Added Nov 20 — spin-the-wheel raffle and giveaway picker with confetti; names save on the device, remove-the-winner respin for multiple prizes
+    - Crowd DJ — Song Requests:
+        href: http://198.23.150.34/crowddj/
+        description: Added Nov 19 — guests request songs and upvote the queue live at DJ Haze gigs; DJ booth view at /crowddj/dj.html (key on the server)
+    - FOE NEM Catering Co.:
+        href: http://198.23.150.34/foe-nem/
+        description: Added Nov 19 — Chicago catering company (rebranded from Maison Verde same day) — weddings, cookouts, corporate, repasts, bar service; packages $18–$38/person; source repo on GitHub, feature/catering-landing-page branch
+    - FOE NEM Catering Co. — Version 2:
+        href: http://198.23.150.34/foe-nem-v2/
+        description: Added Nov 19 — React + Tailwind rebuild of the FOE NEM page, deep purple / cream / tangerine scheme; same menu, packages and contact; v1 stays live at /foe-nem/
+    - Leslie — Corporate Massage Therapy:
+        href: http://198.23.150.34/leslie/
+        description: Added Nov 27 — modern corporate landing page for massage therapist Leslie — on-site chair & table massage programs for downtown offices, packages, FAQ, consultation booking form
+    - Link-in-Bio:
+        href: http://198.23.150.34/bio/
+        description: One link — book me, call me, Instagram (linkyee, on forge2)
+    - Instagram:
+        href: https://www.instagram.com/jay.thebartender/
+        description: "@jay.thebartender — the campaign lives here"
+    - GitHub:
+        href: https://github.com/jayjaybeonone
+        description: All my repos and builds
+
+- Business:
+    - QuoteCard Forge:
+        href: https://jayjaybeonone.github.io/quotecard-forge/
+        description: Storefront — social card packs and bundles
+    - Gumroad Store:
+        href: https://jayvortex14.gumroad.com
+        description: QuoteCard Forge products
+    - The Swarm Market:
+        href: http://198.23.150.34/swarm/
+        description: Bot marketplace
+    - Pinterest Boards:
+        href: https://www.pinterest.com/quotecardforge/
+        description: QuoteCard Forge pins — 3 fresh daily
+
+- Tools:
+    - Card API:
+        href: http://198.23.150.34:3000/
+        description: Social-card API (key required for clean renders)
+
+- Toolbox:
+    - Photopea:
+        href: https://www.photopea.com/
+        description: Photoshop in the browser — the post-Canva workhorse
+    - Remove.bg:
+        href: https://www.remove.bg/
+        description: One-click background removal
+    - Squoosh:
+        href: https://squoosh.app/
+        description: Google's image compressor — works offline
+    - TinyPNG:
+        href: https://tinypng.com/
+        description: Shrink PNGs and JPEGs for cards and pins
+    - Coolors:
+        href: https://coolors.co/
+        description: Color palettes in seconds
+    - Upscayl:
+        href: https://upscayl.org/
+        description: Free AI image upscaler — runs on your own machine
+    - BBC Sound Effects:
+        href: https://sound-effects.bbcrewind.co.uk/
+        description: 33,000+ free sound effects from the BBC archive
+    - Uppbeat:
+        href: https://uppbeat.io/
+        description: Royalty-free music and SFX for reels — no strikes
+    - Subtitle Cat:
+        href: https://subtitlecat.com/
+        description: Auto subtitles and translation for video
+    - Cobalt:
+        href: https://cobalt.tools/
+        description: Clean downloads of your own social clips
+    - Radio Garden:
+        href: https://radio.garden/
+        description: Live radio from everywhere on Earth
+    - PDF24:
+        href: https://tools.pdf24.org/en/
+        description: Full PDF toolkit — merge, split, compress, no catches
+    - PDFGear:
+        href: https://www.pdfgear.com/
+        description: Free desktop PDF editor — edit text, sign, convert
+    - VirusTotal:
+        href: https://www.virustotal.com/
+        description: Scan any file or link with 70+ antivirus engines — check APKs first
+    - urlscan:
+        href: https://urlscan.io/
+        description: Open a suspicious link in a sandbox and watch what it does
+    - Have I Been Pwned:
+        href: https://haveibeenpwned.com/
+        description: Check your emails against known data breaches
+    - Archive.ph:
+        href: https://archive.ph/
+        description: Permanently snapshot any web page — citations that can't change
+    - FlowCV:
+        href: https://flowcv.com/
+        description: Resume builder — free PDF export, no watermark tricks
+    - Webhook.site:
+        href: https://webhook.site/
+        description: Instant URL to inspect webhooks and API calls
+    - PairDrop:
+        href: https://pairdrop.net/
+        description: AirDrop for everything — phone to TV or PC, in the browser
